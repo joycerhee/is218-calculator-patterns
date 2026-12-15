@@ -92,4 +92,4 @@ The run passed 28 tests with 100% line coverage of the `calculator` package. The
 ## Coverage exclusions
 
 - `Calculation.execute()` in `calculation.py` has `# pragma: no cover`. It is the abstract placeholder that only declares the contract. It has no real code, and it can never run because the abstract class can't be created.
-- The `if __name__ == "__main__":` block in `__main__.py` has `# pragma: no cover`. It
+- The `if __name__ == "__main__":` block in `__main__.py` has `# pragma: no cover`. It only calls `main()`, and `main()` is fully tested directly. The import line in `__main__.py` is still covered by a test.
